@@ -1,0 +1,52 @@
+{
+  "features": [
+    "impressions_prev_30d",
+    "clicks_prev_30d",
+    "sessions_prev_30d"
+  ],
+  "train": {
+    "rows": 23485,
+    "clients": 24,
+    "positive": 14206,
+    "prevalence": 0.6048967426016606
+  },
+  "test": {
+    "rows": 3127,
+    "clients": 7,
+    "positive": 2056,
+    "prevalence": 0.6574992005116725
+  },
+  "baseline": {
+    "accuracy": 0.6574992005116725,
+    "precision": 0.6574992005116725,
+    "recall": 1.0,
+    "f1": 0.7933629172294038,
+    "confusion_matrix": [
+      [
+        0,
+        1071
+      ],
+      [
+        0,
+        2056
+      ]
+    ]
+  },
+  "forest": {
+    "accuracy": 0.6559002238567317,
+    "precision": 0.6727785613540197,
+    "recall": 0.9280155642023347,
+    "f1": 0.7800490596892886,
+    "confusion_matrix": [
+      [
+        143,
+        928
+      ],
+      [
+        148,
+        1908
+      ]
+    ]
+  },
+  "dataset": "starter: single pair of adjacent 30-day windows"
+}
